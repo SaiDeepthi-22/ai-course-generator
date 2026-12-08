@@ -1,6 +1,6 @@
 <div align="center">
 
-#  CourseAI — AI Course Generator
+#  AI Course Generator For Topic
 
 ### Type any topic. Get a complete, personalized course in seconds.
 
